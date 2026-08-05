@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interactive Learning | Gradient of a Line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script src="https://www.desmos.com/api/v1.9/calculator.js?apiKey=dcb31709b452b1cf9dc26972add0fda6" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">Gradient of a Line<small>ICTD 361 &middot; Coordinate Geometry</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="lesson.html">Lesson Content</a></li>
+      <li><a href="interactive.html" class="active">Interactive Learning</a></li>
+      <li><a href="practice.html">Practice Activities</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+      <li><a href="about.html">About &amp; Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero container">
+    <span class="crumb">Page 3 of 5</span>
+    <h1>Interactive Learning</h1>
+    <p>Explore the gradient of a line with real tools mathematicians and teachers use &mdash; drag points, plot lines and watch a fully-worked video walkthrough.</p>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="resource-card">
+        <div class="resource-head">
+          <div>
+            <h3>1. GeoGebra Activity &mdash; Gradient of a Line</h3>
+            <p>Move the two points and observe how the gradient value updates on the grid.</p>
+          </div>
+          <div class="tag-row"><span class="chip">GeoGebra</span><span class="chip">Drag &amp; explore</span></div>
+        </div>
+        <div class="resource-body">
+          <iframe class="resource-tool" title="GeoGebra: Gradient of a Line applet"
+            src="https://www.geogebra.org/material/iframe/id/NjzyCVeb/width/900/height/560/border/888888/sfsb/true/smb/false/stb/false/stbh/true/ai/false/asb/false/sri/true/rc/false/ld/false/sdz/true/ctl/false"
+            loading="lazy" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="resource-card">
+        <div class="resource-head">
+          <div>
+            <h3>2. Desmos Graph &mdash; Draggable Line</h3>
+            <p>Drag point A or B in the graph below. The line and the gradient m recalculate instantly.</p>
+          </div>
+          <div class="tag-row"><span class="chip">Desmos</span><span class="chip">Live calculation</span></div>
+        </div>
+        <div class="resource-body">
+          <div id="desmosCalculator" class="resource-tool" style="width:100%;"></div>
+        </div>
+      </div>
+
+      <div class="resource-card">
+        <div class="resource-head">
+          <div>
+            <h3>3. Video Tutorial &mdash; Gradient of a Line</h3>
+            <p>Corbettmaths: a full walkthrough of finding gradient using rise-over-run and the coordinate formula.</p>
+          </div>
+          <div class="tag-row"><span class="chip">YouTube</span><span class="chip">~5 min</span></div>
+        </div>
+        <div class="resource-body">
+          <iframe class="resource-video" title="Gradient of a Line - Corbettmaths"
+            src="https://www.youtube.com/embed/YtHJP1rZ3pI"
+            loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="resource-card">
+        <div class="resource-head">
+          <div>
+            <h3>4. More instructional videos &mdash; Khan Academy</h3>
+            <p>Khan Academy doesn't allow its lessons to be embedded, so open these directly for extra practice and explanation.</p>
+          </div>
+          <div class="tag-row"><span class="chip">External link</span><span class="chip">Khan Academy</span></div>
+        </div>
+        <div class="resource-link-card">
+          <div>
+            <strong>Introduction to slope</strong>
+            <p style="margin:2px 0 0; font-size:.85rem; color:var(--ink-soft);">Sal Khan introduces slope using rise over run, with positive, negative, zero and undefined examples.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener"
+             href="https://www.khanacademy.org/math/algebra-basics/alg-basics-graphing-lines-and-slope/alg-basics-slope/v/introduction-to-slope">Open on Khan Academy &rarr;</a>
+        </div>
+        <hr style="border:none; border-top:1px solid var(--line); margin:0;">
+        <div class="resource-link-card">
+          <div>
+            <strong>Worked example: slope from two points</strong>
+            <p style="margin:2px 0 0; font-size:.85rem; color:var(--ink-soft);">A step-by-step example calculating the gradient of a line through two given coordinates.</p>
+          </div>
+          <a class="btn btn-ghost btn-sm" target="_blank" rel="noopener"
+             href="https://www.khanacademy.org/math/algebra/x2f8bb11595b61c86:linear-equations-graphs/x2f8bb11595b61c86:slope/v/slope-of-a-line-2">Open on Khan Academy &rarr;</a>
+        </div>
+      </div>
+
+      <div class="callout">
+        <h4>Digital citizenship reminder</h4>
+        <p>These tools and videos belong to GeoGebra, Desmos, Khan Academy and Corbettmaths.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="container" style="padding-bottom:40px; display:flex; justify-content:space-between;">
+    <a href="lesson.html" class="btn btn-ghost">&larr; Back: Lesson Content</a>
+    <a href="practice.html" class="btn btn-primary">Next: Practice Activities &rarr;</a>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-bottom" style="border-top:none; margin-top:0;">
+    <span>&copy; <span class="year"></span> Coordinate Geometry Group &middot; ICTD 361</span>
+    <a href="about.html">About &amp; Team</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  window.addEventListener('load', function () {
+    var el = document.getElementById('desmosCalculator');
+    if (el && window.Desmos) {
+      var calc = Desmos.GraphingCalculator(el, {
+        expressionsCollapsed: true,
+        settingsMenu: false,
+        border: false
+      });
+      calc.setExpressions([
+        { id: 'A', latex: 'A=(1,2)', dragMode: Desmos.DragModes.XY, color: Desmos.Colors.BLUE },
+        { id: 'B', latex: 'B=(5,6)', dragMode: Desmos.DragModes.XY, color: Desmos.Colors.RED },
+        { id: 'line', latex: 'y-A.y=\\frac{B.y-A.y}{B.x-A.x}\\left(x-A.x\\right)', color: '#0E8C7F' },
+        { id: 'grad', latex: 'm=\\frac{B.y-A.y}{B.x-A.x}' }
+      ]);
+      calc.setMathBounds({ left: -8, right: 10, bottom: -6, top: 10 });
+    }
+  });
+</script>
+</body>
+</html>

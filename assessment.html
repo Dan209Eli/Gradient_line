@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Assessment | Gradient of a Line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">Gradient of a Line<small>ICTD 361 &middot; Coordinate Geometry</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="lesson.html">Lesson Content</a></li>
+      <li><a href="interactive.html">Interactive Learning</a></li>
+      <li><a href="practice.html">Practice Activities</a></li>
+      <li><a href="assessment.html" class="active">Assessment</a></li>
+      <li><a href="about.html">About &amp; Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero container">
+    <span class="crumb">Page 5 of 5</span>
+    <h1>Assessment</h1>
+    <p>Six questions &mdash; multiple choice, true/false and short answer. Your score is calculated instantly, right here on the page.</p>
+  </div>
+
+  <section>
+    <div class="container" style="max-width:760px;">
+
+      <div class="quiz-progress">
+        <div class="bar"><i id="quizBar"></i></div>
+        <span class="count" id="quizCount">0 / 6 answered</span>
+      </div>
+
+      <div id="quizContainer"></div>
+
+      <div class="quiz-actions">
+        <button id="quizSubmit" class="btn btn-primary">Submit &amp; score my quiz</button>
+        <button id="quizRetry" class="btn btn-ghost">Try again</button>
+      </div>
+
+      <div id="quizResult" class="quiz-result">
+        <span style="font-family:var(--ff-mono); font-size:.8rem; text-transform:uppercase; letter-spacing:.08em; color:#8FB6C9;">Your score</span>
+        <div class="score" id="quizScore">0 / 6</div>
+        <p id="quizScoreMsg" style="color:#DCE7EE; max-width:44ch; margin:0 auto;"></p>
+      </div>
+
+      <div class="callout" style="margin-top:32px;">
+        <h4>Assessment for, as and of learning</h4>
+        <p>This quiz gives instant feedback so you can act on it right away (Assessment <em>for</em> Learning). Retrying and comparing your scores lets you track your own progress (Assessment <em>as</em> Learning). Your teacher may also record a final score here as a formal grade (Assessment <em>of</em> Learning). See the <a href="about.html">About &amp; Team</a> page for how this lesson was designed.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="container" style="padding-bottom:40px; display:flex; justify-content:space-between;">
+    <a href="practice.html" class="btn btn-ghost">&larr; Back: Practice Activities</a>
+    <a href="about.html" class="btn btn-ghost">About &amp; Team &rarr;</a>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-bottom" style="border-top:none; margin-top:0;">
+    <span>&copy; <span class="year"></span> Coordinate Geometry Group &middot; ICTD 361</span>
+    <a href="about.html">About &amp; Team</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script src="js/quiz.js"></script>
+</body>
+</html>

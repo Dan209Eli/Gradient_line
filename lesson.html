@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lesson Content | Gradient of a Line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">Gradient of a Line<small>ICTD 361 &middot; Coordinate Geometry</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="lesson.html" class="active">Lesson Content</a></li>
+      <li><a href="interactive.html">Interactive Learning</a></li>
+      <li><a href="practice.html">Practice Activities</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+      <li><a href="about.html">About &amp; Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero container">
+    <span class="crumb">Page 2 of 5</span>
+    <h1>Lesson Content</h1>
+    <p>Everything you need to understand the gradient of a line &mdash; from the idea of steepness to the formula, worked examples and the four types of gradient.</p>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="callout">
+        <h4>Success criteria</h4>
+        <p>I can find the gradient of a line from two given points, and I can correctly say whether a line's gradient is positive, negative, zero or undefined by looking at its graph or its coordinates.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container two-col">
+      <div>
+        <h2>1. What is the gradient?</h2>
+        <p>The <strong>gradient</strong> (also called <strong>slope</strong>) of a line measures how steep it is &mdash; how much it rises or falls as you move along it. It compares the vertical change (<span class="mono">rise</span>) to the horizontal change (<span class="mono">run</span>) between any two points on the line.</p>
+
+        <div class="formula-box">
+          <div class="formula">m = rise &divide; run = (y&#8322; &minus; y&#8321;) &divide; (x&#8322; &minus; x&#8321;)</div>
+          <small>Where A(x&#8321;, y&#8321;) and B(x&#8322;, y&#8322;) are any two points on the line, and m stands for gradient.</small>
+        </div>
+
+        <p>No matter which two points you pick on a <em>straight</em> line, the gradient you calculate will always be the same &mdash; that's what makes it a reliable measure of steepness.</p>
+      </div>
+
+      <figure class="diagram-card">
+        <svg viewBox="0 0 320 260" width="100%" xmlns="http://www.w3.org/2000/svg">
+          <rect width="320" height="260" fill="#fbfdfa"/>
+          <!-- grid -->
+          <g stroke="#E4EEE6" stroke-width="1">
+            <line x1="0" y1="20" x2="320" y2="20"/><line x1="0" y1="60" x2="320" y2="60"/>
+            <line x1="0" y1="100" x2="320" y2="100"/><line x1="0" y1="140" x2="320" y2="140"/>
+            <line x1="0" y1="180" x2="320" y2="180"/><line x1="0" y1="220" x2="320" y2="220"/>
+            <line x1="40" y1="0" x2="40" y2="260"/><line x1="80" y1="0" x2="80" y2="260"/>
+            <line x1="120" y1="0" x2="120" y2="260"/><line x1="160" y1="0" x2="160" y2="260"/>
+            <line x1="200" y1="0" x2="200" y2="260"/><line x1="240" y1="0" x2="240" y2="260"/>
+            <line x1="280" y1="0" x2="280" y2="260"/>
+          </g>
+          <!-- axes -->
+          <line x1="0" y1="230" x2="320" y2="230" stroke="#9FB6A8" stroke-width="1.6"/>
+          <line x1="30" y1="0" x2="30" y2="260" stroke="#9FB6A8" stroke-width="1.6"/>
+          <!-- line through A and B -->
+          <line x1="60" y1="190" x2="260" y2="50" stroke="#0E8C7F" stroke-width="3"/>
+          <!-- rise/run triangle -->
+          <line x1="60" y1="190" x2="260" y2="190" stroke="#E7A33E" stroke-width="1.8" stroke-dasharray="5 4"/>
+          <line x1="260" y1="190" x2="260" y2="50" stroke="#E7A33E" stroke-width="1.8" stroke-dasharray="5 4"/>
+          <!-- points -->
+          <circle cx="60" cy="190" r="6" fill="#102A40"/>
+          <circle cx="260" cy="50" r="6" fill="#102A40"/>
+          <!-- labels -->
+          <text x="40" y="182" font-family="JetBrains Mono, monospace" font-size="12" fill="#12271F">A(x&#8321;, y&#8321;)</text>
+          <text x="266" y="46" font-family="JetBrains Mono, monospace" font-size="12" fill="#12271F">B(x&#8322;, y&#8322;)</text>
+          <text x="150" y="205" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="12" fill="#8a5b12">run (x&#8322;&minus;x&#8321;)</text>
+          <text x="266" y="120" font-family="JetBrains Mono, monospace" font-size="12" fill="#8a5b12">rise (y&#8322;&minus;y&#8321;)</text>
+        </svg>
+        <figcaption>Rise and run between two points A and B on a straight line.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section-tight graph-bg">
+    <div class="container">
+      <h2>2. The four types of gradient</h2>
+      <p>The sign and size of m tell you the direction and steepness of a line at a glance.</p>
+      <div class="table-wrap">
+      <table class="data-table">
+        <caption>Reading a line's shape from its gradient</caption>
+        <thead>
+          <tr><th>Gradient</th><th>Description</th><th>What it looks like</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><span class="pill pill-pos">m &gt; 0</span></td><td>Positive gradient</td><td>Line rises from left to right.</td></tr>
+          <tr><td><span class="pill pill-neg">m &lt; 0</span></td><td>Negative gradient</td><td>Line falls from left to right.</td></tr>
+          <tr><td><span class="pill pill-zero">m = 0</span></td><td>Zero gradient</td><td>Line is horizontal &mdash; no rise at all.</td></tr>
+          <tr><td><span class="pill pill-undef">m = undefined</span></td><td>Undefined gradient</td><td>Line is vertical &mdash; run is zero, so division is impossible.</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p style="font-size:.9rem; color:var(--ink-soft);">Try each of these on the <a href="index.html">Slope Explorer</a> on the home page &mdash; drag point B directly above A to see the undefined case.</p>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <h2>3. Worked examples</h2>
+
+      <div class="worked">
+        <h4>Example 1 &mdash; Two points with a positive gradient</h4>
+        <p>Find the gradient of the line joining A(1, 2) and B(5, 10).</p>
+        <ol>
+          <li>Label the points: <span class="step-eq">x&#8321;=1, y&#8321;=2, x&#8322;=5, y&#8322;=10</span></li>
+          <li>Apply the formula: <span class="step-eq">m = (y&#8322; &minus; y&#8321;) &divide; (x&#8322; &minus; x&#8321;)</span></li>
+          <li>Substitute: <span class="step-eq">m = (10 &minus; 2) &divide; (5 &minus; 1) = 8 &divide; 4</span></li>
+          <li>Simplify: <span class="step-eq">m = 2</span></li>
+        </ol>
+        <p style="margin-top:10px;"><span class="pill pill-pos">m = 2</span> &mdash; a positive gradient, so the line rises steeply left to right.</p>
+      </div>
+
+      <div class="worked">
+        <h4>Example 2 &mdash; Two points with a negative gradient</h4>
+        <p>Find the gradient of the line joining C(&minus;2, 6) and D(4, &minus;6).</p>
+        <ol>
+          <li>Label the points: <span class="step-eq">x&#8321;=&minus;2, y&#8321;=6, x&#8322;=4, y&#8322;=&minus;6</span></li>
+          <li>Apply the formula: <span class="step-eq">m = (&minus;6 &minus; 6) &divide; (4 &minus; (&minus;2))</span></li>
+          <li>Simplify top and bottom: <span class="step-eq">m = &minus;12 &divide; 6</span></li>
+          <li>Result: <span class="step-eq">m = &minus;2</span></li>
+        </ol>
+        <p style="margin-top:10px;"><span class="pill pill-neg">m = &minus;2</span> &mdash; a negative gradient, so the line falls left to right.</p>
+      </div>
+
+      <div class="callout amber">
+        <h4>Common mistake</h4>
+        <p>Always keep the order of subtraction consistent in the top and bottom of the fraction. If y&#8322; is on top, x&#8322; must also come first on the bottom &mdash; swapping only one will flip the sign of your answer.</p>
+      </div>
+    </div>
+  </section>
+
+  <div class="container" style="padding-bottom:40px; display:flex; justify-content:flex-end;">
+    <a href="interactive.html" class="btn btn-primary">Next: Interactive Learning &rarr;</a>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-bottom" style="border-top:none; margin-top:0;">
+    <span>&copy; <span class="year"></span> Coordinate Geometry Group &middot; ICTD 361</span>
+    <a href="about.html">About &amp; Team</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

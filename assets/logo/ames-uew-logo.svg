@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <circle cx="100" cy="100" r="96" fill="#ffffff" stroke="#0E8C7F" stroke-width="6"/>
+  <circle cx="100" cy="100" r="76" fill="none" stroke="#E7A33E" stroke-width="3" stroke-dasharray="4 4"/>
+  <text x="100" y="72" text-anchor="middle" font-family="monospace" font-size="12" fill="#102A40" font-weight="700">AMES-UEW</text>
+  <text x="100" y="112" text-anchor="middle" font-family="Georgia, serif" font-size="30" fill="#0E8C7F">&#8747;&#8711;f&#183;dA</text>
+  <text x="100" y="150" text-anchor="middle" font-family="monospace" font-size="10" fill="#3B5148">REPLACE WITH REAL LOGO</text>
+  <text x="100" y="164" text-anchor="middle" font-family="monospace" font-size="9" fill="#8FA79C">/assets/logo/ames-uew-logo.svg</text>
+</svg>

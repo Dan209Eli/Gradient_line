@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gradient of a Line | ICTD 361 Mathematics Lesson</title>
+<meta name="description" content="An interactive SHS 1 lesson on the gradient of a line — built for ICTD 361, Web Technologies for Mathematics Teachers, UEW.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">Gradient of a Line<small>ICTD 361 &middot; Coordinate Geometry</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="lesson.html">Lesson Content</a></li>
+      <li><a href="interactive.html">Interactive Learning</a></li>
+      <li><a href="practice.html">Practice Activities</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+      <li><a href="about.html">About &amp; Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section class="hero graph-bg">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow"><span class="dot"></span>ICTD 361 &middot; Web Technologies for Mathematics Teachers</span>
+        <h1>Finding the <span class="accent">gradient</span> of a line, one drag at a time.</h1>
+        <p class="hero-lede">A hands-on Coordinate Geometry lesson that lets you see slope before you calculate it. Drag the two points on the grid and watch rise, run and gradient update live.</p>
+
+        <div class="hero-meta">
+          <div><span>Course</span>ICTD 361 &middot; Web Technologies for Mathematics Teachers</div>
+          <div><span>Topic</span>Gradient of a Line</div>
+          <div><span>Strand</span>Coordinate Geometry</div>
+          <div><span>Class level</span>SHS 1</div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="lesson.html" class="btn btn-primary">Start the lesson</a>
+          <a href="assessment.html" class="btn btn-ghost">Jump to assessment</a>
+        </div>
+      </div>
+
+      <div class="slope-card" aria-label="Interactive slope explorer">
+        <div class="slope-card-head">
+          <h3>Slope Explorer</h3>
+          <span class="tag">Drag points A &amp; B</span>
+        </div>
+        <canvas id="slopeCanvas" class="slope-canvas"></canvas>
+        <div class="slope-readout">
+          <div class="stat"><b data-rise>0</b><span>Rise (&Delta;y)</span></div>
+          <div class="stat"><b data-run>0</b><span>Run (&Delta;x)</span></div>
+          <div class="stat"><b data-m>0</b><span>Gradient m</span></div>
+        </div>
+        <span class="slope-badge" data-badge></span>
+        <p class="slope-hint">Tip: line up B directly above A to make the line vertical — watch what happens to the gradient.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <h2>Lesson objectives</h2>
+        <p>By the end of this lesson, learners will be able to:</p>
+      </div>
+      <div class="two-col">
+        <div>
+          <div class="table-wrap">
+          <table class="data-table">
+            <caption>Learning indicators for this lesson</caption>
+            <thead>
+              <tr><th>#</th><th>By the end of the lesson, learners can&hellip;</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>1</td><td>Explain what the gradient of a line means, using rise and run.</td></tr>
+              <tr><td>2</td><td>Calculate the gradient of a line given two coordinate points, using m = (y&#8322; &minus; y&#8321;) / (x&#8322; &minus; x&#8321;).</td></tr>
+              <tr><td>3</td><td>Classify a line as having a positive, negative, zero or undefined gradient from its graph or coordinates.</td></tr>
+              <tr><td>4</td><td>Apply the gradient concept to solve real-life and examination-style problems.</td></tr>
+            </tbody>
+          </table>
+          </div>
+        </div>
+        <div class="callout">
+          <h4>Why this matters</h4>
+          <p>Gradient describes steepness &mdash; from the pitch of a roof to the incline of a road. Understanding it prepares learners for equations of lines, rates of change, and calculus in later grades.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-tight">
+    <div class="container">
+      <div class="section-head">
+        <h2>Work through the lesson</h2>
+        <p>Four steps, in order &mdash; from the concept to a scored assessment.</p>
+      </div>
+      <div class="card-grid">
+        <a href="lesson.html" class="nav-card">
+          <span class="num">01</span>
+          <h4>Lesson Content</h4>
+          <p>Definitions, the gradient formula, worked examples and a summary table.</p>
+        </a>
+        <a href="interactive.html" class="nav-card">
+          <span class="num">02</span>
+          <h4>Interactive Learning</h4>
+          <p>GeoGebra activity, Desmos graph and instructional videos.</p>
+        </a>
+        <a href="practice.html" class="nav-card">
+          <span class="num">03</span>
+          <h4>Practice Activities</h4>
+          <p>Five practice questions with hints and worked solutions.</p>
+        </a>
+        <a href="assessment.html" class="nav-card">
+          <span class="num">04</span>
+          <h4>Assessment</h4>
+          <p>An auto-scored quiz &mdash; multiple choice, true/false and short answer.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div>
+      <div class="footer-logo">
+        <span class="mark"><img src="assets/logo/ames-uew-logo.jpg" alt="AMES-UEW logo"></span>
+        <div>
+          <strong>Association of Mathematics Education Students</strong><br>
+          <span style="font-size:.8rem; color:#9FBBCB;">University of Education, Winneba</span>
+        </div>
+      </div>
+      <p style="font-size:.84rem; color:#B9CBD8; max-width:42ch;">Built for the ICTD 361 in-class practical assignment: a web-based mathematics lesson on the Gradient of a Line, under the Coordinate Geometry group topic.</p>
+    </div>
+    <div>
+      <h5>Lesson</h5>
+      <ul>
+        <li><a href="lesson.html">Lesson Content</a></li>
+        <li><a href="interactive.html">Interactive Learning</a></li>
+        <li><a href="practice.html">Practice Activities</a></li>
+        <li><a href="assessment.html">Assessment</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Group members</h5>
+      <ul>
+        <li>Ruth Nudedjitor</li>
+        <li>Obed Agba Tetteh</li>
+        <li>Emmanuel Nuley Elorm</li>
+        <li>Jerry Agonga Awaafo</li>
+        <li>Daniel Elikplim Kakraba</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>&copy; <span class="year"></span> Coordinate Geometry Group &middot; ICTD 361</span>
+    <span>Prof. Peter Akayuure &middot; Web Technologies for Mathematics Teachers</span>
+  </div>
+</footer>
+
+<script src="js/slope-tool.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

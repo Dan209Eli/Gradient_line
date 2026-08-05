@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Practice Activities | Gradient of a Line</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="nav-wrap">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">m</span>
+      <span class="brand-text">Gradient of a Line<small>ICTD 361 &middot; Coordinate Geometry</small></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="lesson.html">Lesson Content</a></li>
+      <li><a href="interactive.html">Interactive Learning</a></li>
+      <li><a href="practice.html" class="active">Practice Activities</a></li>
+      <li><a href="assessment.html">Assessment</a></li>
+      <li><a href="about.html">About &amp; Team</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <div class="page-hero container">
+    <span class="crumb">Page 4 of 5</span>
+    <h1>Practice Activities</h1>
+    <p>Work through each question on paper first, then reveal the hint if you're stuck, and the worked solution to check your method.</p>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q1</span></div>
+        <p class="q-body">Find the gradient of the line joining the points (2, 3) and (5, 9).</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p1-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p1-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p1-hint" class="reveal-panel hint"><strong>Hint:</strong> Label (2,3) as (x&#8321;, y&#8321;) and (5,9) as (x&#8322;, y&#8322;), then substitute into m = (y&#8322;&minus;y&#8321;)/(x&#8322;&minus;x&#8321;).</div>
+        <div id="p1-ans" class="reveal-panel answer"><strong>Solution:</strong> m = (9&minus;3)/(5&minus;2) = 6/3 = <strong>2</strong>. This is a positive gradient.</div>
+      </div>
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q2</span></div>
+        <p class="q-body">Find the gradient of the line joining (&minus;1, 4) and (3, &minus;8).</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p2-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p2-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p2-hint" class="reveal-panel hint"><strong>Hint:</strong> Be careful with the negative signs &mdash; write out (&minus;8 &minus; 4) and (3 &minus; (&minus;1)) as separate steps before dividing.</div>
+        <div id="p2-ans" class="reveal-panel answer"><strong>Solution:</strong> m = (&minus;8 &minus; 4)/(3 &minus; (&minus;1)) = &minus;12/4 = <strong>&minus;3</strong>. This is a negative gradient &mdash; the line falls left to right.</div>
+      </div>
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q3</span></div>
+        <p class="q-body">A line passes through (4, 7) and (4, &minus;2). What is its gradient? Explain your answer.</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p3-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p3-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p3-hint" class="reveal-panel hint"><strong>Hint:</strong> Look closely at the x-coordinates of both points before you calculate anything.</div>
+        <div id="p3-ans" class="reveal-panel answer"><strong>Solution:</strong> Both points share x = 4, so run = x&#8322; &minus; x&#8321; = 4 &minus; 4 = 0. Since division by zero is impossible, the gradient is <strong>undefined</strong> &mdash; the line is vertical.</div>
+      </div>
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q4</span></div>
+        <p class="q-body">A line passes through (&minus;3, 5) and (6, 5). What is its gradient? Explain your answer.</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p4-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p4-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p4-hint" class="reveal-panel hint"><strong>Hint:</strong> This time, compare the y-coordinates of the two points.</div>
+        <div id="p4-ans" class="reveal-panel answer"><strong>Solution:</strong> Both points share y = 5, so rise = y&#8322; &minus; y&#8321; = 5 &minus; 5 = 0. m = 0/9 = <strong>0</strong> &mdash; the line is horizontal.</div>
+      </div>
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q5</span></div>
+        <p class="q-body">A wheelchair access ramp rises 1.2 m over a horizontal distance of 6 m. Find the gradient of the ramp.</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p5-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p5-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p5-hint" class="reveal-panel hint"><strong>Hint:</strong> "Rises 1.2 m" is your rise; "horizontal distance of 6 m" is your run &mdash; no coordinates needed here.</div>
+        <div id="p5-ans" class="reveal-panel answer"><strong>Solution:</strong> gradient = rise &divide; run = 1.2 &divide; 6 = <strong>0.2</strong>. Real ramps are usually designed with a gentle gradient like this so they are safe and easy to use.</div>
+      </div>
+
+      <div class="practice-item">
+        <div class="q-head"><span class="q-num">Q6 &middot; Extension</span></div>
+        <p class="q-body">A line has gradient m = 3 and passes through the point (1, 2). Find the y-coordinate of the point on the line where x = 4.</p>
+        <div class="reveal-row">
+          <button class="reveal-btn" data-target="p6-hint" data-show-label="Show hint" data-hide-label="Hide hint">Show hint</button>
+          <button class="reveal-btn" data-target="p6-ans" data-show-label="Show worked solution" data-hide-label="Hide worked solution">Show worked solution</button>
+        </div>
+        <div id="p6-hint" class="reveal-panel hint"><strong>Hint:</strong> Use the gradient formula in reverse: m = (y &minus; 2)/(4 &minus; 1), then solve for y.</div>
+        <div id="p6-ans" class="reveal-panel answer"><strong>Solution:</strong> 3 = (y &minus; 2)/(4 &minus; 1) &rarr; 3 &times; 3 = y &minus; 2 &rarr; 9 = y &minus; 2 &rarr; <strong>y = 11</strong>. So the point (4, 11) lies on the line.</div>
+      </div>
+
+      <div class="callout amber">
+        <h4>Check your work</h4>
+        <p>Once you've attempted all six questions, head to the <a href="assessment.html">Assessment page</a> for a short auto-scored quiz covering the same ideas.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <div class="container" style="padding-bottom:40px; display:flex; justify-content:space-between;">
+    <a href="interactive.html" class="btn btn-ghost">&larr; Back: Interactive Learning</a>
+    <a href="assessment.html" class="btn btn-primary">Next: Assessment &rarr;</a>
+  </div>
+</main>
+
+<footer>
+  <div class="container footer-bottom" style="border-top:none; margin-top:0;">
+    <span>&copy; <span class="year"></span> Coordinate Geometry Group &middot; ICTD 361</span>
+    <a href="about.html">About &amp; Team</a>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
